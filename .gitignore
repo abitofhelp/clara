@@ -119,6 +119,8 @@ $RECYCLE.BIN/
 core
 core.*
 vgcore.*
+# ...but not the Typst document shells copied from abitofhelp/shared_docs
+!core.typ
 # Profiling and Coverage
 gmon.out
 *.gcov
